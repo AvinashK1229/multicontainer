@@ -180,7 +180,7 @@ services:
 
 **1.Clone Repository**
 ```bash
-git clone https://github.com/bharathn1508/Docker-Container.git
+git clone https://github.com/AvinashK1229/multicontainer.git
 ```
 
 
